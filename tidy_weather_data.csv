@@ -1,0 +1,31 @@
+"country","station_name","year","month_name","mean_avg_temp","mean_max_temp","mean_min_temp","mean_humidity","total_precipitation","num_observations"
+"Australia","Sydney Airport",2024,"February",13.93,19.46,8.26,64.24,63.01,29
+"Australia","Sydney Airport",2024,"January",12.53,18.32,7.64,65.28,83.77,31
+"Australia","Sydney Airport",2024,"March",14.3,19.59,8.95,64.58,101.63,31
+"Canada","Toronto Pearson",2024,"February",16.05,21.19,10.49,62.56,65.15,29
+"Canada","Toronto Pearson",2024,"January",13.04,17.1,8.64,65.96,109.53,31
+"Canada","Toronto Pearson",2024,"March",17.18,22.24,12.43,66.3,79.08,31
+"France","Paris Charles de Gaulle",2024,"February",14.82,20.02,9.53,64.59,57.53,29
+"France","Paris Charles de Gaulle",2024,"January",14.52,18.96,9.48,68.94,81.19,31
+"France","Paris Charles de Gaulle",2024,"March",15.99,20.92,10.51,67.42,71.01,31
+"Japan","Tokyo Narita",2024,"February",12.27,17.43,7.22,61.46,87.73,29
+"Japan","Tokyo Narita",2024,"January",14.18,19.46,9.71,64.5,76.86,31
+"Japan","Tokyo Narita",2024,"March",14.18,19.3,9.04,64.59,72.4,31
+"UK","London Heathrow",2024,"February",14.99,19.82,9.54,62.95,60.57,29
+"UK","London Heathrow",2024,"January",14.07,18.68,8.72,67.91,60.76,31
+"UK","London Heathrow",2024,"March",16.33,21.49,11.36,62.63,78.23,31
+"USA","Chicago Midway",2024,"February",14.75,19.73,9.58,62.48,63.92,29
+"USA","Chicago Midway",2024,"January",14.26,19.72,9.18,57.04,66.51,31
+"USA","Chicago Midway",2024,"March",15.04,20.28,10.23,63.45,69.7,31
+"USA","Denver International",2024,"February",13.48,18.46,8.58,63.01,57.43,29
+"USA","Denver International",2024,"January",16.94,22.25,12.29,63.28,61.51,31
+"USA","Denver International",2024,"March",15.08,19.63,10.05,59.74,73.09,31
+"USA","Los Angeles International",2024,"February",13.64,18.48,8.64,64.64,79.47,29
+"USA","Los Angeles International",2024,"January",13.73,18.48,9.69,61.39,68.42,31
+"USA","Los Angeles International",2024,"March",14.77,18.98,10.03,67.01,70.72,31
+"USA","Miami International",2024,"February",14.29,19.35,9.35,68.94,72.54,29
+"USA","Miami International",2024,"January",15.99,20.92,11.63,63.63,72.14,31
+"USA","Miami International",2024,"March",13.55,18.52,7.96,65.42,62.97,31
+"USA","New York JFK",2024,"February",13.87,19.18,8.16,63.02,74.78,29
+"USA","New York JFK",2024,"January",15.65,20.52,10.65,66.88,73.57,31
+"USA","New York JFK",2024,"March",16.84,22.46,11.6,66.47,74.32,31
